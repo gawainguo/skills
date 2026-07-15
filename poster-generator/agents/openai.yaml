@@ -1,0 +1,4 @@
+interface:
+  display_name: "Poster Generator"
+  short_description: "Create minimal PNG article poster sets."
+  default_prompt: "Use $poster-generator to generate a Xiaohongshu-style poster set from this article:"
