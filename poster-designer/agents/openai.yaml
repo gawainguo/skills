@@ -1,0 +1,4 @@
+interface:
+  display_name: "海报设计师"
+  short_description: "从风格与文案到 SVG 及 PNG/JPEG 的完整海报设计流程"
+  default_prompt: "使用 $poster-designer 根据我的主题、文案与参考图设计并导出一张海报。"
